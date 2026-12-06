@@ -47,7 +47,7 @@ quance-web/
 
 ## Before going live — TODOs
 
-1. **Domain** — replace the placeholder `https://www.quance.com/` with the real domain in:
+1. **Domain** — replace the placeholder `https://www.quance.store/` with the real domain in:
    - `index.html`, `about.html`, `products.html`, `contact.html` (canonical + Open Graph URLs)
    - `sitemap.xml`, `robots.txt`
    - the JSON-LD block in `index.html`

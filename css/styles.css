@@ -970,6 +970,12 @@ ul {
 .footer__contact .addr {
   line-height: 1.6;
 }
+.footer__contact a {
+  color: rgba(255, 255, 255, 0.72);
+}
+.footer__contact a:hover {
+  color: var(--orange-500);
+}
 .footer__contact .mono {
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
   letter-spacing: 0.02em;
