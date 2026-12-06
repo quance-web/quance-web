@@ -1,0 +1,7 @@
+# Local brand source kit (assets are copied into /assets)
+QUANCE_Brand_Kit/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

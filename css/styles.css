@@ -5,15 +5,15 @@
 
 /* ---- Design tokens ---- */
 :root {
-  --navy-950: #081426;
-  --navy-900: #0b1f3a;
-  --navy-800: #122a4d;
-  --navy-700: #1a3763;
-  --blue-600: #2563eb;
-  --blue-500: #3b82f6;
-  --gold-500: #c9a227;
-  --gold-600: #a9861d;
-  --gold-100: #f6eed6;
+  --navy-950: #081a33;
+  --navy-900: #102B52;
+  --navy-800: #14325c;
+  --navy-700: #1c4174;
+  --blue-600: #0878C4;
+  --blue-500: #1e8bd8;
+  --orange-500: #FF8C22;
+  --orange-600: #e0740a;
+  --orange-100: #ffe4c2;
 
   --ink-900: #0f172a;
   --ink-700: #1f2937;
@@ -24,7 +24,7 @@
   --gray-300: #cbd5e1;
   --gray-200: #e2e8f0;
   --gray-100: #f1f5f9;
-  --gray-50: #f8fafc;
+  --gray-50: #F5F7FA;
   --white: #ffffff;
 
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
@@ -105,12 +105,12 @@ ul {
 }
 
 ::selection {
-  background: var(--gold-500);
+  background: var(--orange-500);
   color: var(--white);
 }
 
 :focus-visible {
-  outline: 3px solid rgba(37, 99, 235, 0.5);
+  outline: 3px solid rgba(8, 120, 196, 0.5);
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -144,7 +144,7 @@ ul {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--gold-600);
+  color: var(--orange-600);
 }
 
 .section-title {
@@ -193,11 +193,11 @@ ul {
 }
 
 .btn--gold {
-  background: var(--gold-500);
+  background: var(--orange-500);
   color: var(--navy-950);
 }
 .btn--gold:hover {
-  background: var(--gold-600);
+  background: var(--orange-600);
   color: var(--navy-950);
 }
 
@@ -387,7 +387,7 @@ ul {
   position: relative;
   overflow: hidden;
   color: var(--white);
-  background: radial-gradient(120% 130% at 85% -10%, #1e4a86 0%, var(--navy-800) 42%, var(--navy-950) 100%);
+  background: radial-gradient(120% 130% at 85% -10%, #0878C4 0%, var(--navy-800) 42%, var(--navy-950) 100%);
 }
 .hero__grid {
   position: relative;
@@ -419,7 +419,7 @@ ul {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--gold-500);
+  background: var(--orange-500);
 }
 .hero__title {
   color: var(--white);
@@ -431,7 +431,7 @@ ul {
 }
 .hero__title em {
   font-style: normal;
-  color: var(--gold-500);
+  color: var(--orange-500);
 }
 .hero__lead {
   font-size: 1.16rem;
@@ -526,14 +526,14 @@ ul {
   height: 420px;
   top: -160px;
   right: -120px;
-  background: radial-gradient(circle at 30% 30%, rgba(201, 162, 39, 0.5), transparent 60%);
+  background: radial-gradient(circle at 30% 30%, rgba(255, 140, 34, 0.5), transparent 60%);
 }
 .hero__orb--2 {
   width: 300px;
   height: 300px;
   bottom: -120px;
   left: -100px;
-  background: radial-gradient(circle at 30% 30%, rgba(59, 130, 246, 0.5), transparent 60%);
+  background: radial-gradient(circle at 30% 30%, rgba(8, 120, 196, 0.5), transparent 60%);
 }
 .hero__pattern {
   position: absolute;
@@ -549,7 +549,7 @@ ul {
   position: relative;
   overflow: hidden;
   color: var(--white);
-  background: radial-gradient(120% 140% at 15% -10%, #1e4a86 0%, var(--navy-800) 45%, var(--navy-950) 100%);
+  background: radial-gradient(120% 140% at 15% -10%, #0878C4 0%, var(--navy-800) 45%, var(--navy-950) 100%);
   padding-block: 84px 72px;
 }
 .page-hero__content {
@@ -611,7 +611,7 @@ ul {
   justify-content: center;
   border-radius: 14px;
   background: var(--navy-900);
-  color: var(--gold-500);
+  color: var(--orange-500);
   margin-bottom: 20px;
 }
 .card__icon svg {
@@ -726,7 +726,7 @@ ul {
 .stat-float b {
   display: block;
   font-size: 1.6rem;
-  color: var(--gold-500);
+  color: var(--orange-500);
 }
 .stat-float span {
   font-size: 0.82rem;
@@ -748,7 +748,7 @@ ul {
   flex: none;
   width: 20px;
   height: 20px;
-  color: var(--gold-600);
+  color: var(--orange-600);
   margin-top: 3px;
 }
 
@@ -816,7 +816,7 @@ ul {
   justify-content: center;
   border-radius: 12px;
   background: var(--navy-900);
-  color: var(--gold-500);
+  color: var(--orange-500);
 }
 .contact-card__icon svg {
   width: 22px;
@@ -876,7 +876,7 @@ ul {
 .form-field textarea:focus {
   outline: none;
   border-color: var(--blue-600);
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  box-shadow: 0 0 0 4px rgba(8, 120, 196, 0.12);
 }
 .form-field textarea {
   min-height: 140px;
@@ -893,7 +893,7 @@ ul {
   position: relative;
   overflow: hidden;
   color: var(--white);
-  background: radial-gradient(120% 160% at 80% 0%, #1e4a86 0%, var(--navy-800) 48%, var(--navy-950) 100%);
+  background: radial-gradient(120% 160% at 80% 0%, #0878C4 0%, var(--navy-800) 48%, var(--navy-950) 100%);
   border-radius: var(--radius-lg);
   padding: 56px;
 }
@@ -959,7 +959,7 @@ ul {
   font-size: 0.94rem;
 }
 .footer__links a:hover {
-  color: var(--gold-500);
+  color: var(--orange-500);
 }
 .footer__contact {
   display: grid;
@@ -989,7 +989,7 @@ ul {
   color: rgba(255, 255, 255, 0.6);
 }
 .footer__bottom a:hover {
-  color: var(--gold-500);
+  color: var(--orange-500);
 }
 
 /* ---- Utilities ---- */
@@ -1028,8 +1028,8 @@ ul {
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.04em;
-  color: var(--gold-600);
-  background: var(--gold-100);
+  color: var(--orange-600);
+  background: var(--orange-100);
   border-radius: 999px;
   vertical-align: middle;
   white-space: nowrap;
@@ -1037,11 +1037,11 @@ ul {
 .note-box {
   margin-top: 22px;
   padding: 14px 18px;
-  border: 1px solid #e6d5a3;
-  background: var(--gold-100);
+  border: 1px solid #ffd9b0;
+  background: var(--orange-100);
   border-radius: var(--radius-sm);
   font-size: 0.88rem;
-  color: #7a5c12;
+  color: #8a4b0a;
 }
 .note-box p {
   margin: 0;
@@ -1172,4 +1172,76 @@ ul {
   .cat-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ==========================================================================
+   Brand kit integration (logos, icon tiles, about visual)
+   ========================================================================== */
+.brand__logo {
+  display: block;
+  height: 38px;
+  width: auto;
+}
+.footer__brand .brand__logo {
+  height: 58px;
+}
+.hero__logo {
+  width: 210px;
+  height: auto;
+  margin-bottom: 18px;
+}
+
+.about-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 360px;
+  padding: 52px 36px;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(120% 130% at 85% -10%, #0878C4 0%, var(--navy-800) 42%, var(--navy-950) 100%);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.about-visual img {
+  width: 250px;
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+.about-visual__since {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.cat-card {
+  text-align: center;
+}
+.cat-card__icon {
+  display: block;
+  width: 92px;
+  height: 92px;
+  margin: 28px auto 16px;
+  object-fit: contain;
+}
+.card__icon--img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+.logo-bilingual {
+  display: block;
+  max-width: 340px;
+  height: auto;
+  margin-top: 24px;
+}
+
+@media (max-width: 480px) {
+  .brand__logo { height: 30px; }
+  .footer__brand .brand__logo { height: 46px; }
 }

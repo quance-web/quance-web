@@ -1,0 +1,13 @@
+{
+  "name": "QUANCE — Yiwu Quance E-Commerce Trading Firm",
+  "short_name": "QUANCE",
+  "description": "Official website of QUANCE (Yiwu Quance E-Commerce Trading Firm)",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#102B52",
+  "theme_color": "#102B52",
+  "icons": [
+    { "src": "assets/web/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/web/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
