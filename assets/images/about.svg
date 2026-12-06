@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="QUANCE — Since 2013">
+  <defs>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a3763"/>
+      <stop offset="1" stop-color="#0b1f3a"/>
+    </linearGradient>
+    <radialGradient id="aglow" cx="0.32" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c9a227" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="adots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#ffffff"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#abg)"/>
+  <rect width="800" height="600" fill="url(#aglow)"/>
+  <rect width="800" height="600" fill="url(#adots)" opacity="0.1"/>
+  <g transform="translate(340,168) scale(1.9)" fill="none" stroke="#c9a227" stroke-width="5" stroke-linecap="round">
+    <circle cx="28" cy="29" r="15"/>
+    <path d="M39 41 L49 52"/>
+  </g>
+  <text x="400" y="408" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" letter-spacing="8" fill="#ffffff">QUANCE</text>
+  <text x="400" y="448" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="7" fill="#ffffff" opacity="0.62">SINCE 2013</text>
+</svg>
